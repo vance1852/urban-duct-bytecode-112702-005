@@ -21,6 +21,8 @@ def inspect():
     replies = [r for r in events if r['event'] == 'confirm' and r['call'] == sent['call']]
     assert len({r['artifact'] for r in replies}) == 2
     assert devices['HX']['buffer'] > devices['LT']['buffer'] > devices['LK']['buffer']
+    extra = (ROOT / 'procedure/segment-2.duct').read_text(encoding='utf-8')
+    assert 'digital_pressure' in devices['LX']['operators'] and extra.count(' register ') > devices['LX']['buffer']
     assert next(r for r in events if r['event'] == 'move')['seq'] < replies[0]['seq']
     return f'{len(devices)} 种终端，{len(events)} 条观察和终端往来记录'
 

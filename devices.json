@@ -30,6 +30,26 @@
       ]
     }
   },
+  "LX": {
+    "abi": 2,
+    "operators": [
+      "entry_label",
+      "read_tag",
+      "type_id",
+      "visual_boolean",
+      "digital_pressure",
+      "pending",
+      "seal"
+    ],
+    "buffer": 2,
+    "write_ack": "record",
+    "substitute": {
+      "batch": [
+        "pending",
+        "seal"
+      ]
+    }
+  },
   "LK": {
     "abi": 1,
     "operators": [
