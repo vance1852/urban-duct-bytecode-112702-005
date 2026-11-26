@@ -1,0 +1,17 @@
+procedure segment@2
+observe tagged: bool source entry_label
+if tagged
+  observe identity: text source read_tag
+else
+  observe identity: text source type_id
+end
+observe rinse: bool source visual_boolean
+observe pressure: decimal source digital_pressure
+group sample atomic
+ register entrance(identity)
+ register condition(identity,rinse)
+ register pressure_note(identity,pressure)
+ wait entrance
+ wait condition
+ wait pressure_note
+end

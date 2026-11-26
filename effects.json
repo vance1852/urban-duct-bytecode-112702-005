@@ -1,0 +1,33 @@
+{
+  "entrance": [
+    "text"
+  ],
+  "condition": [
+    "text",
+    "bool"
+  ],
+  "pressure_note": [
+    "text",
+    "decimal"
+  ],
+  "proofs": {
+    "group": [
+      "call",
+      "group_size",
+      "rows"
+    ],
+    "record": [
+      "call",
+      "signoff",
+      "row"
+    ],
+    "pending": [
+      "call",
+      "row"
+    ],
+    "seal": [
+      "call",
+      "rows"
+    ]
+  }
+}

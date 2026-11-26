@@ -1,0 +1,89 @@
+[
+  {
+    "seq": 1,
+    "event": "take",
+    "run": "D7",
+    "artifact": "segment@1",
+    "device": "HX"
+  },
+  {
+    "seq": 2,
+    "event": "observe",
+    "run": "D7",
+    "name": "tagged",
+    "value": false
+  },
+  {
+    "seq": 3,
+    "event": "observe",
+    "run": "D7",
+    "name": "identity",
+    "value": "K-11"
+  },
+  {
+    "seq": 4,
+    "event": "observe",
+    "run": "D7",
+    "name": "rinse",
+    "value": true
+  },
+  {
+    "seq": 5,
+    "event": "write",
+    "run": "D7",
+    "call": "w-600",
+    "device": "HX",
+    "group": "sample"
+  },
+  {
+    "seq": 6,
+    "event": "move",
+    "run": "D7",
+    "to": "LT"
+  },
+  {
+    "seq": 7,
+    "event": "confirm",
+    "run": "D7",
+    "call": "w-600",
+    "artifact": "segment@2",
+    "status": "done",
+    "rows": [
+      "entrance",
+      "condition",
+      "pressure_note"
+    ]
+  },
+  {
+    "seq": 8,
+    "event": "confirm",
+    "run": "D7",
+    "call": "w-600",
+    "artifact": "segment@1",
+    "status": "done",
+    "rows": [
+      "entrance",
+      "condition"
+    ]
+  },
+  {
+    "seq": 9,
+    "event": "take",
+    "run": "D8",
+    "artifact": "segment@1",
+    "device": "HX"
+  },
+  {
+    "seq": 10,
+    "event": "observe",
+    "run": "D8",
+    "name": "tagged",
+    "value": true
+  },
+  {
+    "seq": 11,
+    "event": "move",
+    "run": "D8",
+    "to": "LT"
+  }
+]

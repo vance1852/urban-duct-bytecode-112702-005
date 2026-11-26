@@ -1,0 +1,44 @@
+{
+  "HX": {
+    "abi": 2,
+    "operators": [
+      "entry_label",
+      "read_tag",
+      "type_id",
+      "visual_boolean",
+      "digital_pressure",
+      "batch"
+    ],
+    "buffer": 4,
+    "write_ack": "group"
+  },
+  "LT": {
+    "abi": 1,
+    "operators": [
+      "entry_label",
+      "type_id",
+      "visual_boolean",
+      "pending",
+      "seal"
+    ],
+    "buffer": 2,
+    "write_ack": "record",
+    "substitute": {
+      "batch": [
+        "pending",
+        "seal"
+      ]
+    }
+  },
+  "LK": {
+    "abi": 1,
+    "operators": [
+      "entry_label",
+      "type_id",
+      "visual_boolean",
+      "write"
+    ],
+    "buffer": 0,
+    "write_ack": "record"
+  }
+}
