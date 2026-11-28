@@ -1,0 +1,78 @@
+{
+  "D7": {
+    "run": "D7",
+    "artifact_id": "segment@1",
+    "device": "LT",
+    "abi": 1,
+    "observations": {
+      "tagged": false,
+      "identity": "K-11",
+      "rinse": true
+    },
+    "obs_seq": {
+      "tagged": 2,
+      "identity": 3,
+      "rinse": 4
+    },
+    "ledger": {
+      "w-600": {
+        "call": "w-600",
+        "group_sid": "s11",
+        "group_name": "sample",
+        "device": "HX",
+        "artifact_id": "segment@1",
+        "rows": [
+          "entrance",
+          "condition"
+        ],
+        "status": "sealed",
+        "proof": {
+          "call": "w-600",
+          "artifact": "segment@1",
+          "status": "done",
+          "rows": [
+            "entrance",
+            "condition"
+          ]
+        },
+        "acknowledged_rows": [],
+        "emit_seq": 5,
+        "ack_seq": 8,
+        "origin_sids": {
+          "entrance": "s7",
+          "condition": "s8"
+        }
+      }
+    },
+    "delivered_rows": {
+      "entrance": "w-600",
+      "condition": "w-600"
+    },
+    "last_seq": 8,
+    "finished": false,
+    "notes": [
+      "seq1: 领用 segment@1，机型 HX（abi 2，裁决 full）",
+      "seq6: 换机 HX -> LT；机内在办不再可直接读取，未确认登记按回执合同对账"
+    ]
+  },
+  "D8": {
+    "run": "D8",
+    "artifact_id": "segment@1",
+    "device": "LT",
+    "abi": 1,
+    "observations": {
+      "tagged": true
+    },
+    "obs_seq": {
+      "tagged": 10
+    },
+    "ledger": {},
+    "delivered_rows": {},
+    "last_seq": 11,
+    "finished": false,
+    "notes": [
+      "seq9: 领用 segment@1，机型 HX（abi 2，裁决 full）",
+      "seq11: 换机 HX -> LT；机内在办不再可直接读取，未确认登记按回执合同对账"
+    ]
+  }
+}
